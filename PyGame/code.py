@@ -42,6 +42,14 @@ def vytvor_ovoce(had, existujici_ovoce):
 
 def herni_krok(had, ovoce):
   """Provede jeden krok herní logiky. Vrací False při nárazu, jinak True."""
+  had.ocas.append({"x": had.x, "y": had.y})
+  had.x += had.dx
+  had.y += had.dy
+  
+  if ovoce ["x"] == had.x and ovoce ["y"] == had.y:
+    delka +1
+  had.ocas.pop(0)
+
   return True
 
 
